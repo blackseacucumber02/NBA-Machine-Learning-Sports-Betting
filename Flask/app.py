@@ -5,6 +5,8 @@ from functools import lru_cache
 import subprocess, requests, re, time
 
 
+import utils.transport
+import utils.session
 @lru_cache()
 def fetch_fanduel(ttl_hash=None):
     del ttl_hash
